@@ -115,3 +115,38 @@ td small{font-size:.86em;color:var(--muted)}
 tbody tr.grp+tr td{border-top:0}
 .chart .rowlab{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
 .tcap{margin:10px auto 0;font-size:15.5px;line-height:1.48;color:var(--muted);text-align:center;max-width:50em;text-wrap:pretty}
+
+/* Study overview. Each comparison links to its experimental protocol. */
+:root { --ui:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif }
+body {background:#fff linear-gradient(#f1f6fb,white 490px) no-repeat}
+.page {padding-top:32px}
+.study,.highlights,.scope-note,.summary-full summary,.toc {font-family:var(--ui)}
+.study {text-align:left}
+.study .kicker {font-size:15px;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:15px}
+.study .kicker a {color:var(--ink);font-weight:600;text-decoration:none}
+.study .topic {font-size:14px;color:var(--link);font-weight:600;margin-top:30px}
+.study h1 {margin:9px 0 16px;max-width:29ch;text-wrap:balance;font:700 clamp(32px,4.2vw,50px)/1.07 var(--ui);letter-spacing:-.038em}
+.study p {font-size:18px;line-height:1.53;margin:0;max-width:80ch}
+.study nav {display:flex;gap:8px 22px;flex-wrap:wrap;margin:17px 0 26px;font-size:15px;font-weight:500}
+.study a,.scope-note a {text-decoration-color:#9ab4d1}
+.study a:hover,.scope-note a:hover {text-decoration:underline}
+.highlights {display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid #ccd8e4;gap:20px;padding:19px 0}
+.highlights a {display:grid;align-content:start;text-decoration:none;color:var(--text);font-size:14px;line-height:1.45}
+.highlights strong {font-size:clamp(22px,2.3vw,30px);letter-spacing:-.03em;color:#12569c;line-height:1.2;font-variant-numeric:tabular-nums}
+.highlights b {color:var(--ink);font-size:15px;margin:6px 0 2px}
+.highlights a:hover b {text-decoration:underline}
+.page .scope-note {font-size:15px;line-height:1.55;margin:15px 0 24px;color:#465566}
+.summary-full {margin:24px 0}
+.summary-full summary {font-size:15px;color:var(--link);cursor:pointer}
+.summary-full .tldr {margin:12px 0}
+.summary-full p+p {margin-top:12px}
+@media(max-width:680px) {
+  .page {padding-top:20px}
+  .study .topic {margin-top:20px}
+  .study p {font-size:16px}
+  .study nav {gap:6px 16px;margin-bottom:20px}
+  .highlights {grid-template-columns:1fr;gap:15px}
+  .highlights a {grid-template-columns:35% 1fr;column-gap:10px}
+  .highlights strong {grid-row:span 2;font-size:clamp(17px,5.2vw,22px)}
+  .highlights b {margin:0}
+}

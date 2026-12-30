@@ -1,6 +1,6 @@
 # BADAS 3.0 · Reinforcement learning for autonomous driving
 
-[Driving videos and results](https://stevenybuilder.github.io/driving-rl/) · [GPU benchmark](https://stevenybuilder.github.io/driving-rl/#gpu) · [Closed-loop experiments](https://stevenybuilder.github.io/driving-rl/#replanning)
+[Driving experiments and results](https://stevenybuilder.github.io/driving-rl/) · [GPU benchmark](https://stevenybuilder.github.io/driving-rl/#gpu) · [Closed-loop experiments](https://stevenybuilder.github.io/driving-rl/#replanning)
 
 I fine-tuned a one-billion-parameter video planner with GRPO. The planner proposes six trajectories. A batched CUDA implementation of NAVSIM’s PDM scorer evaluates them, and the rewards update adapters in the V-JEPA encoder and the trajectory head.
 
@@ -16,4 +16,4 @@ I fine-tuned a one-billion-parameter video planner with GRPO. The planner propos
 
 **Where did it fail?** GRPO improved the first plan, but replacing it every half second made the car drive worse. On 288 test scenes the failure-trained planner scored 74.58 when keeping its initial plan and 47.54 when replanning at every call. [See the replanning study](https://stevenybuilder.github.io/driving-rl/#replanning).
 
-This repository hosts the interactive report and videos. Open [index.html](index.html) to inspect the page source.
+This repository hosts the interactive report and benchmark tables. Open [index.html](index.html) to inspect the page source.
